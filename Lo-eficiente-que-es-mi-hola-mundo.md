@@ -1,0 +1,1 @@
+No tiene loops innecesarios, ni necesita iterar largas listas.
